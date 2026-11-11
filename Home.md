@@ -1,1 +1,1 @@
-![alt](https://web.whatsapp.com/cc811fe7-4341-4a5b-849a-5a0d48bb7ba3)
+![alt](https://cdn.phototourl.com/member/2026-11-11-dd11658e-418b-49e3-bece-a997f507b157.jpg)
